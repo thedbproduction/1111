@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Wedding Studio | Photography & Design</title>
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Poppins,sans-serif;
+    background:#111;
+    color:white;
+}
+
+
+/* NAVBAR */
+
+header{
+    width:100%;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#000;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    font-family:'Playfair Display';
+    font-size:30px;
+    color:#d4af37;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    font-size:15px;
+}
+
+nav a:hover{
+    color:#d4af37;
+}
+
+
+/* HERO */
+
+.hero{
+
+    height:90vh;
+    background:
+    linear-gradient(
+    rgba(0,0,0,.5),
+    rgba(0,0,0,.8)),
+    url("images/wedding-bg.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+}
+
+
+.hero h1{
+
+    font-family:'Playfair Display';
+    font-size:65px;
+    color:#fff;
+
+}
+
+.hero span{
+    color:#d4af37;
+}
+
+
+.hero p{
+    margin:20px;
+    font-size:20px;
+}
+
+
+.btn{
+
+background:#d4af37;
+color:black;
+padding:14px 35px;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+
+}
+
+
+
+/* SERVICES */
+
+
+section{
+    padding:70px 8%;
+}
+
+
+.title{
+
+text-align:center;
+font-family:'Playfair Display';
+font-size:40px;
+color:#d4af37;
+margin-bottom:40px;
+
+}
+
+
+.services{
+
+display:grid;
+grid-template-columns:
+repeat(auto-fit,minmax(250px,1fr));
+
+gap:25px;
+
+}
+
+
+.card{
+
+background:#1b1b1b;
+padding:30px;
+border-radius:15px;
+text-align:center;
+transition:.4s;
+
+}
+
+
+.card:hover{
+
+transform:translateY(-10px);
+box-shadow:0 0 20px #d4af37;
+
+}
+
+
+.card h2{
+
+color:#d4af37;
+margin-bottom:15px;
+
+}
+
+
+.card p{
+
+line-height:2;
+
+}
+
+
+/* GALLERY PREVIEW */
+
+
+.gallery{
+
+display:grid;
+grid-template-columns:
+repeat(auto-fit,minmax(200px,1fr));
+gap:15px;
+
+}
+
+
+.gallery img{
+
+width:100%;
+height:220px;
+object-fit:cover;
+border-radius:15px;
+
+}
+
+
+
+/* FOOTER */
+
+
+footer{
+
+background:#000;
+padding:30px;
+text-align:center;
+color:#aaa;
+
+}
+
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:40px;
+}
+
+nav{
+display:none;
+}
+
+}
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<div class="logo">
+Wedding Studio
+</div>
+
+
+<nav>
+
+<a href="index.html">Home</a>
+<a href="photo-gallery.html">Photo Gallery</a>
+<a href="videogallery.html">Video Gallery</a>
+<a href="GraphicDesign.html">Graphic Design</a>
+<a href="About Us.html">About</a>
+<a href="Contact.html">Contact</a>
+
+</nav>
+
+
+</header>
+
+
+
+<!-- HERO -->
+
+
+<div class="hero">
+
+
+<div>
+
+<h1>
+Creating Beautiful
+<br>
+<span>Wedding Memories</span>
+</h1>
+
+
+<p>
+Professional Photography, Videography,
+Graphic Design & Digital Content Solutions
+</p>
+
+
+<a class="btn" href="contact.html">
+Book Now
+</a>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+<!-- SERVICES -->
+
+
+<section>
+
+
+<h1 class="title">
+Our Services
+</h1>
+
+
+<div class="services">
+
+
+
+<div class="card">
+
+<h2>📸 Photography</h2>
+
+<p>
+
+Wedding Photography<br>
+Pre Wedding Shoot<br>
+Event Photography<br>
+Portrait Photography<br>
+Product Photography
+
+</p>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h2>🎥 Videography</h2>
+
+<p>
+
+Cinematic Wedding Film<br>
+Drone Coverage<br>
+Haldi Ceremony<br>
+Sangeet<br>
+Reception
+
+</p>
+
+</div>
+
+
+
+
+
+<div class="card">
+
+<h2>🎨 Graphic Design</h2>
+
+<p>
+
+Logo Design<br>
+Invitation Card<br>
+Digital Invitation<br>
+Poster Design<br>
+Banner Design
+
+</p>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h2>💻 Video Editing</h2>
+
+<p>
+
+Wedding Highlight<br>
+Instagram Reels<br>
+Color Grading<br>
+YouTube Videos<br>
+Motion Graphics
+
+</p>
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<!-- PHOTO PREVIEW -->
+
+
+<section>
+
+
+<h1 class="title">
+Latest Moments
+</h1>
+
+
+<div class="gallery">
+
+
+<img src="images/photo1.jpg">
+
+<img src="images/photo2.jpg">
+
+<img src="images/photo3.jpg">
+
+<img src="images/photo4.jpg">
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<footer>
+
+© 2026 Wedding Studio  
+<br>
+Photography | Videography | Design
+
+</footer>
+
+
+</body>
+</html>

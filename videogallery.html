@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Wedding Zone - Video Gallery</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+    background:#f7f7f7;
+}
+
+/* HEADER */
+
+header{
+    background:#111;
+    color:#fff;
+    padding:18px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#FFD700;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    font-size:16px;
+}
+
+nav a:hover{
+    color:#FFD700;
+}
+
+/* HERO */
+
+.hero{
+    height:70vh;
+    background:url("images/wedding-banner.jpg") center/cover;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero h1{
+    font-size:55px;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:20px;
+}
+
+/* SECTION */
+
+section{
+    padding:70px 8%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:50px;
+    color:#333;
+}
+
+/* CATEGORY */
+
+.category{
+    margin-bottom:80px;
+}
+
+.category h2{
+    margin-bottom:30px;
+    color:#d4a017;
+    font-size:30px;
+    border-left:6px solid gold;
+    padding-left:15px;
+}
+
+/* GRID */
+
+.video-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.video-card{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.12);
+    transition:.3s;
+}
+
+.video-card:hover{
+    transform:translateY(-8px);
+}
+
+.video-card video{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.video-card h3{
+    padding:15px;
+    font-size:18px;
+    text-align:center;
+}
+
+/* FOOTER */
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:35px;
+}
+
+.section-title{
+font-size:30px;
+}
+
+}
+</style>
+
+</head>
+<body>
+
+<header>
+
+<div class="logo">The Wedding Zone</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Photo Gallery</a>
+<a href="#">Video Gallery</a>
+<a href="#">Graphic Design</a>
+<a href="#">About</a>
+<a href="#">Contact</a>
+</nav>
+
+</header>
+
+<!-- HOME -->
+
+<div class="hero">
+<div>
+<h1>Wedding Cinematic Memories</h1>
+<p>Photography • Videography • Graphic Design</p>
+</div>
+</div>
+
+<!-- VIDEO GALLERY -->
+
+<section>
+
+<h1 class="section-title">Video Gallery</h1>
+
+<!-- Ganpati -->
+
+<div class="category">
+
+<h2>🎉 Ganpati Videos (10)</h2>
+
+<div class="video-grid">
+
+<!-- Repeat 10 -->
+
+<div class="video-card">
+<video controls poster="thumb1.jpg">
+<source src="video1.mp4" type="video/mp4">
+</video>
+<h3>Ganpati Video 1</h3>
+</div>
+
+<div class="video-card">
+<video controls poster="thumb2.jpg">
+<source src="video2.mp4" type="video/mp4">
+</video>
+<h3>Ganpati Video 2</h3>
+</div>
+
+<div class="video-card">
+<video controls poster="thumb3.jpg">
+<source src="video3.mp4">
+</video>
+<h3>Ganpati Video 3</h3>
+</div>
+
+<div class="video-card"><video controls><source src="video4.mp4"></video><h3>Ganpati Video 4</h3></div>
+<div class="video-card"><video controls><source src="video5.mp4"></video><h3>Ganpati Video 5</h3></div>
+<div class="video-card"><video controls><source src="video6.mp4"></video><h3>Ganpati Video 6</h3></div>
+<div class="video-card"><video controls><source src="video7.mp4"></video><h3>Ganpati Video 7</h3></div>
+<div class="video-card"><video controls><source src="video8.mp4"></video><h3>Ganpati Video 8</h3></div>
+<div class="video-card"><video controls><source src="video9.mp4"></video><h3>Ganpati Video 9</h3></div>
+<div class="video-card"><video controls><source src="video10.mp4"></video><h3>Ganpati Video 10</h3></div>
+
+</div>
+
+</div>
+
+<!-- Vastu -->
+
+<div class="category">
+
+<h2>🏠 Vastu Pujan Videos (4)</h2>
+
+<div class="video-grid">
+
+<div class="video-card"><video controls><source src="vastu1.mp4"></video><h3>Vastu 1</h3></div>
+
+<div class="video-card"><video controls><source src="vastu2.mp4"></video><h3>Vastu 2</h3></div>
+
+<div class="video-card"><video controls><source src="vastu3.mp4"></video><h3>Vastu 3</h3></div>
+
+<div class="video-card"><video controls><source src="vastu4.mp4"></video><h3>Vastu 4</h3></div>
+
+</div>
+
+</div>
+
+<!-- AI -->
+
+<div class="category">
+
+<h2>🤖 AI Photo Make Videos (4)</h2>
+
+<div class="video-grid">
+
+<div class="video-card"><video controls><source src="ai1.mp4"></video><h3>AI Video 1</h3></div>
+
+<div class="video-card"><video controls><source src="ai2.mp4"></video><h3>AI Video 2</h3></div>
+
+<div class="video-card"><video controls><source src="ai3.mp4"></video><h3>AI Video 3</h3></div>
+
+<div class="video-card"><video controls><source src="ai4.mp4"></video><h3>AI Video 4</h3></div>
+
+</div>
+
+</div>
+
+<!-- BTS -->
+
+<div class="category">
+
+<h2>🎬 BTS Shoot Videos (2)</h2>
+
+<div class="video-grid">
+
+<div class="video-card"><video controls><source src="bts1.mp4"></video><h3>BTS Shoot 1</h3></div>
+
+<div class="video-card"><video controls><source src="bts2.mp4"></video><h3>BTS Shoot 2</h3></div>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 The Wedding Zone | Wedding Photography & Videography
+
+</footer>
+
+</body>
+</html>

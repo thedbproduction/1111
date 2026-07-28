@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>The Wedding Zone</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#faf8f6;
+color:#333;
+}
+
+/* Navigation */
+
+nav{
+position:fixed;
+width:100%;
+top:0;
+left:0;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 8%;
+background:rgba(255,255,255,.15);
+backdrop-filter:blur(18px);
+z-index:999;
+}
+
+.logo{
+font-size:30px;
+font-family:Playfair Display;
+color:#fff;
+font-weight:bold;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:35px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+font-weight:500;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:#FFD700;
+}
+
+/* Hero */
+
+.hero{
+height:100vh;
+background:url("images/wedding-banner.jpg") center/cover;
+display:flex;
+justify-content:center;
+align-items:center;
+position:relative;
+}
+
+.hero::before{
+content:"";
+position:absolute;
+width:100%;
+height:100%;
+background:rgba(0,0,0,.45);
+}
+
+.hero-content{
+position:relative;
+text-align:center;
+color:white;
+}
+
+.hero-content h1{
+font-size:70px;
+font-family:Playfair Display;
+margin-bottom:20px;
+}
+
+.hero-content p{
+font-size:22px;
+margin-bottom:35px;
+}
+
+.hero-content a{
+text-decoration:none;
+padding:14px 35px;
+background:#D4AF37;
+color:white;
+border-radius:40px;
+font-weight:bold;
+transition:.3s;
+}
+
+.hero-content a:hover{
+background:#fff;
+color:#D4AF37;
+}
+
+/* Section */
+
+section{
+padding:90px 8%;
+}
+
+.title{
+text-align:center;
+font-size:45px;
+font-family:Playfair Display;
+margin-bottom:15px;
+}
+
+.subtitle{
+text-align:center;
+color:#777;
+margin-bottom:60px;
+}
+
+/* Category */
+
+.category{
+margin-bottom:70px;
+}
+
+.category h2{
+font-size:32px;
+margin-bottom:25px;
+color:#c49b3b;
+font-family:Playfair Display;
+}
+
+/* Gallery */
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.gallery img{
+width:100%;
+height:320px;
+object-fit:cover;
+border-radius:18px;
+transition:.4s;
+box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+/* Footer */
+
+footer{
+background:#111;
+color:#ddd;
+padding:30px;
+text-align:center;
+margin-top:50px;
+}
+
+@media(max-width:768px){
+
+.hero-content h1{
+font-size:45px;
+}
+
+nav ul{
+display:none;
+}
+
+}
+
+</style>
+
+</head>
+<body>
+
+<nav>
+
+<div class="logo">
+The Wedding Zone
+</div>
+
+<ul>
+<li><a href="home.html">Home</a></li>
+<li><a href="photo-gallery.html">Photo Gallery</a></li>
+<li><a href="videogallery.html">Video Gallery</a></li>
+<li><a href="GraphicDesign.html">Graphic Design</a></li>
+<li><a href="About Us.html">About</a></li>
+<li><a href="Contact.html">Contact</a></li>
+</ul>
+
+</nav>
+
+<!-- Hero -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Capturing Every Beautiful Moment</h1>
+
+<p>Wedding • Engagement • Ganpati • Vastu Pujan • Cinematic Memories</p>
+
+<a href="#gallery">View Gallery</a>
+
+</div>
+
+</section>
+
+<!-- Gallery -->
+
+<section id="gallery">
+
+<h1 class="title">Photo Gallery</h1>
+
+<p class="subtitle">
+Beautiful moments captured forever
+</p>
+
+<!-- Ganpati -->
+
+<div class="category">
+
+<h2>Ganpati</h2>
+
+<div class="gallery">
+
+<img src="images/ganpati1.jpg">
+
+<img src="images/ganpati2.jpg">
+
+<img src="images/ganpati3.jpg">
+
+<img src="images/ganpati4.jpg">
+
+<img src="images/ganpati5.jpg">
+
+<img src="images/ganpati6.jpg">
+
+</div>
+
+</div>
+
+<!-- Vastu -->
+
+<div class="category">
+
+<h2>Vastu Pujan</h2>
+
+<div class="gallery">
+
+<img src="images/vastu1.jpg">
+
+<img src="images/vastu2.jpg">
+
+<img src="images/vastu3.jpg">
+
+<img src="images/vastu4.jpg">
+
+<img src="images/vastu5.jpg">
+
+<img src="images/vastu6.jpg">
+
+</div>
+
+</div>
+
+<!-- AI -->
+
+<div class="category">
+
+<h2>AI Photo Make</h2>
+
+<div class="gallery">
+
+<img src="images/ai1.jpg">
+
+<img src="images/ai2.jpg">
+
+<img src="images/ai3.jpg">
+
+<img src="images/ai4.jpg">
+
+<img src="images/ai5.jpg">
+
+<img src="images/ai6.jpg">
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 The Wedding Zone | Wedding Photography & Cinematic Films
+
+</footer>
+
+</body>
+</html>
